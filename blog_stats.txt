@@ -1,0 +1,7 @@
+2
+1 posts/first_post.md
+ 22 posts/first_post.md
+ 14 posts/second_post.md
+ 36 total
+Learning Git
+Site Title: My Tech Blog Author: Your Name Theme: Dark Mode
